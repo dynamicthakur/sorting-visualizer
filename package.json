@@ -1,0 +1,28 @@
+{
+  "name": "sorting-visualizer",
+  "version": "1.0.0",
+  "description": "Sorting algorithm visualizer",
+  "private": true,
+  "scripts": {
+    "serve": "http-server . -p 5173 -c-1",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dynamicthakur/sorting-visualizer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dynamicthakur/sorting-visualizer/issues"
+  },
+  "homepage": "https://github.com/dynamicthakur/sorting-visualizer#readme",
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.79",
+    "@playwright/test": "^1.62.1",
+    "http-server": "^14.1.1"
+  }
+}
